@@ -15,7 +15,7 @@
     "excalibur": "^1.0.0"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@types/node": "^22.10.0",
     "parcel": "2.16.4",
     "typescript": "5.9.3"
